@@ -33,6 +33,11 @@
       "name": "alif-kl-meadow",
       "source": "./themes/alif-kl-meadow",
       "description": "The Kuala Lumpur skyline in smooth vector behind the critter meadow: Petronas Twin Towers, Menara KL, The Exchange 106 and Merdeka Maybank Tower, hazy pastel by day and lit up under a plum starry sky by night."
+    },
+    {
+      "name": "alif-cosmic",
+      "source": "./themes/alif-cosmic",
+      "description": "Deep space for Claude: an indigo sky with a soft nebula, the Milky Way, a slowly turning spiral galaxy, a ringed planet, shooting stars and calm space critters (an astronaut, a rocket pilot, a planet sitter and two cheering crowds on little moons). Dark only."
     }
   ]
 }
