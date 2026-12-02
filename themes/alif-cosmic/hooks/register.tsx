@@ -56,6 +56,6 @@ export const register: Register = on => {
 
     const { Svg } = $.ui.resolve(e)
 
-    return <Svg source={SCENE} alt="Deep space with a nebula, the Milky Way, a spiral galaxy, a ringed planet and little pixel critters floating, flying a rocket and cheering on two small moons" isInteractive />
+    return <Svg source={SCENE} alt="Deep space with a nebula, the Milky Way, a spiral galaxy, a ringed planet and little pixel critters: one clinging to a rock beside a black hole, one at a laptop on a moon, one frozen in ice, a rocket pilot and an astronaut" isInteractive />
   })
 }
